@@ -1,0 +1,16 @@
+export const COLORS = {
+  background: '#0a0a0a',
+  card: '#111111',
+  surface: '#161616',
+  surfaceHigh: '#1e1e1e',
+  accent: '#00c853',
+  accentDim: 'rgba(0, 200, 83, 0.12)',
+  text: '#ffffff',
+  textSecondary: '#b0b0b0',
+  textMuted: '#555555',
+  border: '#222222',
+  borderLight: '#2e2e2e',
+  white: '#ffffff',
+  black: '#000000',
+  overlay: 'rgba(0,0,0,0.6)',
+} as const;
